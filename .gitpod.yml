@@ -1,0 +1,8 @@
+# Gitpod config: Ein Klick öffnen -> baut automatisch die Firmware
+tasks:
+  - name: Build WLED WordClock (esp32dev)
+    init: bash gp-build.sh
+    command: |
+      echo "Fertig. Firmware liegt (falls Build erfolgreich) in:"
+      echo "WLED/.pio/build/esp32dev/firmware.bin"
+      ls -lah WLED/.pio/build/esp32dev/ || true
